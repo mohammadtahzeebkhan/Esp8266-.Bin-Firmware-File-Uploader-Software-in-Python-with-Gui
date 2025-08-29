@@ -1,0 +1,6 @@
+pyqt5
+pyserial
+pyusb
+esptool
+intelhex
+Pillow
